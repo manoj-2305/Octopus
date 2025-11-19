@@ -1,0 +1,39 @@
+<form id="agent-config-form">
+    <h2 id="agent-title">Agent Configuration</h2>
+    <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+    </div>
+    <div class="form-group">
+        <label for="display-name">Display Name</label>
+        <input type="text" id="display-name" required>
+    </div>
+    <div id="agent-specific-params">
+        <!-- Dynamic params based on agent type -->
+    </div>
+    <div class="form-group">
+        <label>Schedules</label>
+        <div id="schedules">
+            <div class="schedule-item">
+                <select class="schedule-type">
+                    <option value="cron">Cron</option>
+                    <option value="interval">Interval</option>
+                </select>
+                <input type="text" class="schedule-value" placeholder="0 6 * * * or seconds">
+                <select class="timezone">
+                    <option value="UTC">UTC</option>
+                    <option value="America/New_York">America/New_York</option>
+                    <option value="America/Los_Angeles">America/Los_Angeles</option>
+                    <option value="Europe/London">Europe/London</option>
+                    <option value="Europe/Paris">Europe/Paris</option>
+                    <option value="Asia/Tokyo">Asia/Tokyo</option>
+                    <option value="Asia/Kolkata">Asia/Kolkata</option>
+                    <option value="Australia/Sydney">Australia/Sydney</option>
+                </select>
+                <button type="button" class="remove-schedule">Remove</button>
+            </div>
+        </div>
+        <button type="button" id="add-schedule">Add Schedule</button>
+    </div>
+    <button type="submit" class="btn-primary">Activate Agent</button>
+</form>
